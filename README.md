@@ -1,4 +1,4 @@
 # General
-Brainfuck interpretator with most common optimizations
+Brainfuck interpreter with most common optimizations
 
 TODO: add test suite
