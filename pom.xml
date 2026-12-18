@@ -118,8 +118,12 @@
                   <imageName>brainfuck</imageName>
                   <buildArgs>
                       <buildArg>--gc=G1</buildArg>
-                      <buildArg>-R:MaxHeapSize=1G</buildArg>
-                      <buildArg>-march=native</buildArg>
+                      <buildArg>-O2</buildArg>
+                      <buildArg>-march=compatibility</buildArg>
+                      <buildArg>-R:MaxHeapSize=128m</buildArg>
+                      <buildArg>-R:+AlwaysPreTouch</buildArg>
+                      <buildArg>-R:+DisableExplicitGC</buildArg>
+                      <buildArg>-R:+ParallelRefProcEnabled</buildArg>
                   </buildArgs>
                 </configuration>
               </plugin>
